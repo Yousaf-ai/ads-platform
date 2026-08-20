@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "advertiser": "Advertiser",
+    "publisher": "Publisher",
+    "admin": "Admin",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "dashboard": "Dashboard"
+  },
+  "marketing": {
+    "heroTitle": "Run ads across the apps, sites, and games people already use",
+    "heroSubtitle": "A self-serve ad network. Create campaigns in minutes, reach real audiences worldwide, and pay only for results.",
+    "ctaStart": "Start advertising",
+    "ctaPublish": "Become a publisher",
+    "featureTargetingTitle": "Precise targeting",
+    "featureTargetingBody": "Geo, OS, device, language, and contextual targeting — no third-party IDs required.",
+    "featureFraudTitle": "Fraud-protected",
+    "featureFraudBody": "Server-side counting, signed SDK requests, and per-publisher invalid-traffic scoring keep your budget safe.",
+    "featureGlobalTitle": "Built for every country",
+    "featureGlobalBody": "Multi-currency, localized in 8 languages, and rolling out country-by-country with local compliance.",
+    "featurePayoutsTitle": "Fast publisher payouts",
+    "featurePayoutsBody": "Stripe Connect onboarding and KYC, Net-30 payouts, and a configurable revenue share."
+  },
+  "auth": {
+    "signInTitle": "Sign in to your account",
+    "signUpTitle": "Create your account",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "role": "I want to",
+    "roleAdvertiser": "Advertise my business",
+    "rolePublisher": "Monetize my app or site",
+    "continueWithGoogle": "Continue with Google",
+    "or": "or",
+    "signInSubmit": "Sign in",
+    "signUpSubmit": "Create account",
+    "alreadyHaveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "mfaPrompt": "Enter your authenticator code",
+    "mfaCode": "Authentication code",
+    "verify": "Verify"
+  },
+  "dashboard": {
+    "welcome": "Welcome, {name}",
+    "overview": "Overview",
+    "campaigns": "Campaigns",
+    "creatives": "Creatives",
+    "billing": "Billing",
+    "apps": "Apps & sites",
+    "placements": "Placements",
+    "payouts": "Payouts",
+    "analytics": "Analytics",
+    "moderation": "Moderation",
+    "fraud": "Fraud review",
+    "settings": "Settings"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading…",
+    "empty": "Nothing here yet",
+    "back": "Back"
+  },
+  "errors": {
+    "authRequired": "You must be signed in to view this page.",
+    "adminRequired": "Admin access required.",
+    "generic": "Something went wrong. Please try again."
+  }
+}

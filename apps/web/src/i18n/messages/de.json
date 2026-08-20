@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "advertiser": "Werbetreibender",
+    "publisher": "Publisher",
+    "admin": "Administrator",
+    "signIn": "Anmelden",
+    "signUp": "Registrieren",
+    "signOut": "Abmelden",
+    "dashboard": "Dashboard"
+  },
+  "marketing": {
+    "heroTitle": "Schalten Sie Werbung in den Apps, Sites und Spielen, die Menschen bereits nutzen",
+    "heroSubtitle": "Ein Self-Service-Werbenetzwerk. Erstellen Sie Kampagnen in Minuten, erreichen Sie echte Zielgruppen weltweit und zahlen Sie nur für Ergebnisse.",
+    "ctaStart": "Werbung schalten",
+    "ctaPublish": "Publisher werden",
+    "featureTargetingTitle": "Präzises Targeting",
+    "featureTargetingBody": "Geo-, OS-, Geräte-, Sprach- und kontextbezogenes Targeting — ohne Drittanbieter-IDs.",
+    "featureFraudTitle": "Betrugsgeschützt",
+    "featureFraudBody": "Serverseitige Zählung, signierte SDK-Anfragen und ungültigen Traffic-Scoring pro Publisher schützen Ihr Budget.",
+    "featureGlobalTitle": "Für jedes Land gemacht",
+    "featureGlobalBody": "Multi-Währung, in 8 Sprachen lokalisiert und Land für Land mit lokaler Compliance eingeführt.",
+    "featurePayoutsTitle": "Schnelle Publisher-Auszahlungen",
+    "featurePayoutsBody": "Stripe-Connect-Onboarding und KYC, Net-30-Auszahlungen und konfigurierbare Umsatzaufteilung."
+  },
+  "auth": {
+    "signInTitle": "Melden Sie sich bei Ihrem Konto an",
+    "signUpTitle": "Erstellen Sie Ihr Konto",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "fullName": "Vollständiger Name",
+    "role": "Ich möchte",
+    "roleAdvertiser": "Mein Unternehmen bewerben",
+    "rolePublisher": "Meine App oder Site monetarisieren",
+    "continueWithGoogle": "Mit Google fortfahren",
+    "or": "oder",
+    "signInSubmit": "Anmelden",
+    "signUpSubmit": "Konto erstellen",
+    "alreadyHaveAccount": "Bereits ein Konto?",
+    "noAccount": "Noch kein Konto?",
+    "mfaPrompt": "Geben Sie Ihren Authenticator-Code ein",
+    "mfaCode": "Authentifizierungscode",
+    "verify": "Bestätigen"
+  },
+  "dashboard": {
+    "welcome": "Willkommen, {name}",
+    "overview": "Übersicht",
+    "campaigns": "Kampagnen",
+    "creatives": "Creatives",
+    "billing": "Abrechnung",
+    "apps": "Apps & Sites",
+    "placements": "Placements",
+    "payouts": "Auszahlungen",
+    "analytics": "Analytik",
+    "moderation": "Moderation",
+    "fraud": "Betrugsprüfung",
+    "settings": "Einstellungen"
+  },
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "create": "Erstellen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "loading": "Laden…",
+    "empty": "Noch nichts hier",
+    "back": "Zurück"
+  },
+  "errors": {
+    "authRequired": "Sie müssen angemeldet sein, um diese Seite zu sehen.",
+    "adminRequired": "Administratorzugriff erforderlich.",
+    "generic": "Etwas ist schiefgelaufen. Bitte erneut versuchen."
+  }
+}

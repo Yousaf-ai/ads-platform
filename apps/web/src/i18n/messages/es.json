@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "advertiser": "Anunciante",
+    "publisher": "Editor",
+    "admin": "Administrador",
+    "signIn": "Iniciar sesión",
+    "signUp": "Registrarse",
+    "signOut": "Cerrar sesión",
+    "dashboard": "Panel"
+  },
+  "marketing": {
+    "heroTitle": "Publicita en las apps, sitios y juegos que la gente ya usa",
+    "heroSubtitle": "Una red publicitaria autoservicio. Crea campañas en minutos, llega a audiencias reales en todo el mundo y paga solo por resultados.",
+    "ctaStart": "Empezar a anunciar",
+    "ctaPublish": "Convertirse en editor",
+    "featureTargetingTitle": "Segmentación precisa",
+    "featureTargetingBody": "Segmentación por geo, SO, dispositivo, idioma y contexto, sin IDs de terceros.",
+    "featureFraudTitle": "Protegido contra fraude",
+    "featureFraudBody": "Conteo del lado del servidor, solicitudes SDK firmadas y puntuación de tráfico inválido por editor protegen tu presupuesto.",
+    "featureGlobalTitle": "Diseñado para cada país",
+    "featureGlobalBody": "Multimoneda, localizado en 8 idiomas y desplegado país a país con cumplimiento local.",
+    "featurePayoutsTitle": "Pagos rápidos para editores",
+    "featurePayoutsBody": "Incorporación y KYC con Stripe Connect, pagos Net-30 y reparto de ingresos configurable."
+  },
+  "auth": {
+    "signInTitle": "Inicia sesión en tu cuenta",
+    "signUpTitle": "Crea tu cuenta",
+    "email": "Correo",
+    "password": "Contraseña",
+    "fullName": "Nombre completo",
+    "role": "Quiero",
+    "roleAdvertiser": "Anunciar mi negocio",
+    "rolePublisher": "Monetizar mi app o sitio",
+    "continueWithGoogle": "Continuar con Google",
+    "or": "o",
+    "signInSubmit": "Iniciar sesión",
+    "signUpSubmit": "Crear cuenta",
+    "alreadyHaveAccount": "¿Ya tienes una cuenta?",
+    "noAccount": "¿No tienes una cuenta?",
+    "mfaPrompt": "Introduce tu código de autenticador",
+    "mfaCode": "Código de autenticación",
+    "verify": "Verificar"
+  },
+  "dashboard": {
+    "welcome": "Bienvenido, {name}",
+    "overview": "Resumen",
+    "campaigns": "Campañas",
+    "creatives": "Creatividades",
+    "billing": "Facturación",
+    "apps": "Apps y sitios",
+    "placements": "Ubicaciones",
+    "payouts": "Pagos",
+    "analytics": "Analítica",
+    "moderation": "Moderación",
+    "fraud": "Revisión de fraude",
+    "settings": "Ajustes"
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "create": "Crear",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "loading": "Cargando…",
+    "empty": "Aún no hay nada aquí",
+    "back": "Volver"
+  },
+  "errors": {
+    "authRequired": "Debes iniciar sesión para ver esta página.",
+    "adminRequired": "Se requiere acceso de administrador.",
+    "generic": "Algo salió mal. Inténtalo de nuevo."
+  }
+}

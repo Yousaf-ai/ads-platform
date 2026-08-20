@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "advertiser": "Annonceur",
+    "publisher": "Éditeur",
+    "admin": "Administrateur",
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire",
+    "signOut": "Se déconnecter",
+    "dashboard": "Tableau de bord"
+  },
+  "marketing": {
+    "heroTitle": "Diffusez vos annonces sur les apps, sites et jeux déjà utilisés",
+    "heroSubtitle": "Un réseau publicitaire en libre-service. Créez des campagnes en quelques minutes, touchez de vraies audiences mondialement et payez uniquement les résultats.",
+    "ctaStart": "Commencer à annoncer",
+    "ctaPublish": "Devenir éditeur",
+    "featureTargetingTitle": "Ciblage précis",
+    "featureTargetingBody": "Ciblage géo, OS, appareil, langue et contextuel — sans identifiants tiers.",
+    "featureFraudTitle": "Protégé contre la fraude",
+    "featureFraudBody": "Comptage côté serveur, requêtes SDK signées et scoring du trafic invalide par éditeur protègent votre budget.",
+    "featureGlobalTitle": "Conçu pour chaque pays",
+    "featureGlobalBody": "Multidevise, localisé en 8 langues et déployé pays par pays avec conformité locale.",
+    "featurePayoutsTitle": "Paiements éditeurs rapides",
+    "featurePayoutsBody": "Intégration et KYC Stripe Connect, paiements Net-30 et partage de revenus configurable."
+  },
+  "auth": {
+    "signInTitle": "Connectez-vous à votre compte",
+    "signUpTitle": "Créez votre compte",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "fullName": "Nom complet",
+    "role": "Je veux",
+    "roleAdvertiser": "Annoncer mon entreprise",
+    "rolePublisher": "Monétiser mon app ou site",
+    "continueWithGoogle": "Continuer avec Google",
+    "or": "ou",
+    "signInSubmit": "Se connecter",
+    "signUpSubmit": "Créer le compte",
+    "alreadyHaveAccount": "Vous avez déjà un compte ?",
+    "noAccount": "Pas de compte ?",
+    "mfaPrompt": "Saisissez votre code d'authentification",
+    "mfaCode": "Code d'authentification",
+    "verify": "Vérifier"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue, {name}",
+    "overview": "Aperçu",
+    "campaigns": "Campagnes",
+    "creatives": "Créations",
+    "billing": "Facturation",
+    "apps": "Apps et sites",
+    "placements": "Emplacements",
+    "payouts": "Paiements",
+    "analytics": "Analytique",
+    "moderation": "Modération",
+    "fraud": "Examen des fraudes",
+    "settings": "Paramètres"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "loading": "Chargement…",
+    "empty": "Rien pour l'instant",
+    "back": "Retour"
+  },
+  "errors": {
+    "authRequired": "Vous devez être connecté pour voir cette page.",
+    "adminRequired": "Accès administrateur requis.",
+    "generic": "Une erreur s'est produite. Réessayez."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@ads/sdk-flutter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ads Platform Flutter SDK (Dart). See src/ads_sdk.dart for the API surface.",
+  "scripts": {
+    "typecheck": "echo 'no TS typecheck for Dart package'"
+  }
+}

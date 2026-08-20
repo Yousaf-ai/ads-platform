@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "advertiser": "المعلن",
+    "publisher": "الناشر",
+    "admin": "المشرف",
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "signOut": "تسجيل الخروج",
+    "dashboard": "لوحة التحكم"
+  },
+  "marketing": {
+    "heroTitle": "أعلن على التطبيقات والمواقع والألعاب التي يستخدمها الناس بالفعل",
+    "heroSubtitle": "شبكة إعلانية ذاتية الخدمة. أنشئ حملات في دقائق، وصل إلى جماهير حقيقية حول العالم، وادفع مقابل النتائج فقط.",
+    "ctaStart": "ابدأ الإعلان",
+    "ctaPublish": "كن ناشراً",
+    "featureTargetingTitle": "استهداف دقيق",
+    "featureTargetingBody": "استهداف جغرافي ونظام تشغيل وجهاز ولغة وسياقي — بدون معرّفات خارجية.",
+    "featureFraudTitle": "محمي من الاحتيال",
+    "featureFraudBody": "العدّ من جهة الخادم وطلبات SDK موقعة وتقييم الزيارات غير الصالحة لكل ناشر تحمي ميزانيتك.",
+    "featureGlobalTitle": "مصمم لكل دولة",
+    "featureGlobalBody": "عملات متعددة، مترجم إلى 8 لغات، ويُطلق دولة تلو الأخرى مع الامتثال المحلي.",
+    "featurePayoutsTitle": "مدفوعات سريعة للناشرين",
+    "featurePayoutsBody": "إعداد Stripe Connect والتحقق KYC، مدفوعات Net-30، وتقاسم إيرادات قابل للضبط."
+  },
+  "auth": {
+    "signInTitle": "سجّل الدخول إلى حسابك",
+    "signUpTitle": "أنشئ حسابك",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "fullName": "الاسم الكامل",
+    "role": "أريد",
+    "roleAdvertiser": "الإعلان عن عملي",
+    "rolePublisher": "تحقيق الدخل من تطبيقي أو موقعي",
+    "continueWithGoogle": "المتابعة عبر Google",
+    "or": "أو",
+    "signInSubmit": "تسجيل الدخول",
+    "signUpSubmit": "إنشاء حساب",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "noAccount": "ليس لديك حساب؟",
+    "mfaPrompt": "أدخل رمز المصادقة",
+    "mfaCode": "رمز المصادقة",
+    "verify": "تحقّق"
+  },
+  "dashboard": {
+    "welcome": "مرحباً، {name}",
+    "overview": "نظرة عامة",
+    "campaigns": "الحملات",
+    "creatives": "الإعلانات",
+    "billing": "الفوترة",
+    "apps": "التطبيقات والمواقع",
+    "placements": "المواضع",
+    "payouts": "المدفوعات",
+    "analytics": "التحليلات",
+    "moderation": "الإشراف",
+    "fraud": "مراجعة الاحتيال",
+    "settings": "الإعدادات"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "create": "إنشاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "loading": "جارٍ التحميل…",
+    "empty": "لا شيء هنا بعد",
+    "back": "رجوع"
+  },
+  "errors": {
+    "authRequired": "يجب تسجيل الدخول لعرض هذه الصفحة.",
+    "adminRequired": "مطلوب وصول المشرف.",
+    "generic": "حدث خطأ ما. حاول مرة أخرى."
+  }
+}

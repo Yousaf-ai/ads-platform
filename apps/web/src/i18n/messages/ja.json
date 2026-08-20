@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "advertiser": "広告主",
+    "publisher": "パブリッシャー",
+    "admin": "管理者",
+    "signIn": "ログイン",
+    "signUp": "登録",
+    "signOut": "ログアウト",
+    "dashboard": "ダッシュボード"
+  },
+  "marketing": {
+    "heroTitle": "人々が既に使っているアプリ・サイト・ゲームで広告を配信",
+    "heroSubtitle": "セルフサービス広告ネットワーク。数分でキャンペーンを作成し、世界中の実際のオーディエンスにリーチし、成果にのみ支払います。",
+    "ctaStart": "広告を始める",
+    "ctaPublish": "パブリッシャーになる",
+    "featureTargetingTitle": "精度の高いターゲティング",
+    "featureTargetingBody": "地域・OS・デバイス・言語・コンテキストターゲティング — サードパーティID不要。",
+    "featureFraudTitle": "不正防止",
+    "featureFraudBody": "サーバー側カウント、署名付きSDKリクエスト、パブリッシャー別無効トラフィックスコアリングが予算を守ります。",
+    "featureGlobalTitle": "すべての国向けに設計",
+    "featureGlobalBody": "複数通貨、8言語にローカライズ、各国の法令遵守とともに国別に展開。",
+    "featurePayoutsTitle": "迅速なパブリッシャー支払い",
+    "featurePayoutsBody": "Stripe ConnectオンボーディングとKYC、Net-30支払い、設定可能な収益分配。"
+  },
+  "auth": {
+    "signInTitle": "アカウントにログイン",
+    "signUpTitle": "アカウントを作成",
+    "email": "メール",
+    "password": "パスワード",
+    "fullName": "氏名",
+    "role": "目的",
+    "roleAdvertiser": "自社の広告を出す",
+    "rolePublisher": "アプリやサイトを収益化",
+    "continueWithGoogle": "Googleで続行",
+    "or": "または",
+    "signInSubmit": "ログイン",
+    "signUpSubmit": "アカウント作成",
+    "alreadyHaveAccount": "すでにアカウントをお持ちですか？",
+    "noAccount": "アカウントをお持ちでないですか？",
+    "mfaPrompt": "認証コードを入力",
+    "mfaCode": "認証コード",
+    "verify": "確認"
+  },
+  "dashboard": {
+    "welcome": "ようこそ、{name}",
+    "overview": "概要",
+    "campaigns": "キャンペーン",
+    "creatives": "クリエイティブ",
+    "billing": "請求",
+    "apps": "アプリとサイト",
+    "placements": "プレースメント",
+    "payouts": "支払い",
+    "analytics": "分析",
+    "moderation": "モデレーション",
+    "fraud": "不正審査",
+    "settings": "設定"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "キャンセル",
+    "create": "作成",
+    "delete": "削除",
+    "edit": "編集",
+    "loading": "読み込み中…",
+    "empty": "まだ何もありません",
+    "back": "戻る"
+  },
+  "errors": {
+    "authRequired": "このページを表示するにはログインが必要です。",
+    "adminRequired": "管理者権限が必要です。",
+    "generic": "問題が発生しました。再試行してください。"
+  }
+}
