@@ -34,7 +34,11 @@ export default function middleware(request: NextRequest) {
       "media-src 'self' https:",
       // Allow inline styles for the app shell; scripts are 'self' only.
       "style-src 'self' 'unsafe-inline'",
-      "script-src 'self'",
+      // Next.js App Router injects inline <script> tags for the RSC hydration
+      // payload (self.__next_f.push). These are required for hydration, so
+      // 'unsafe-inline' is needed unless a per-request nonce scheme is wired
+      // up. Ad creatives run in sandboxed iframes with their own stricter CSP.
+      "script-src 'self' 'unsafe-inline'",
       "connect-src 'self' https://*.supabase.co https://api.stripe.com",
       "frame-src 'self' https://js.stripe.com",
       "object-src 'none'",

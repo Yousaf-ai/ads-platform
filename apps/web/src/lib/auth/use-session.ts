@@ -22,17 +22,25 @@ export function useQueryState(): SessionState {
 
   useEffect(() => {
     let active = true;
-    const supabase = getBrowserClient();
+    let supabase: ReturnType<typeof getBrowserClient> | null;
+    try {
+      supabase = getBrowserClient();
+    } catch {
+      // Supabase env vars not configured (e.g. marketing-only build).
+      // Degrade to signed-out state instead of crashing the page.
+      if (active) setState({ profile: null, loading: false });
+      return;
+    }
 
     async function load() {
       const {
         data: { user },
-      } = await supabase.auth.getUser();
+      } = await supabase!.auth.getUser();
       if (!user) {
         if (active) setState({ profile: null, loading: false });
         return;
       }
-      const { data } = await supabase
+      const { data } = await supabase!
         .from("profiles")
         .select("*")
         .eq("id", user.id)
@@ -42,7 +50,7 @@ export function useQueryState(): SessionState {
 
     load();
 
-    const { data: sub } = supabase.auth.onAuthStateChange(() => load());
+    const { data: sub } = supabase!.auth.onAuthStateChange(() => load());
     return () => {
       active = false;
       sub.subscription.unsubscribe();
